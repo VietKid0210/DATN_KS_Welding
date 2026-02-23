@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DATNKS_Welding</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="login_hint">Tên dăng nhập</string>
+</resources>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <include
+        android:id="@+id/layoutLogin"
+        layout="@layout/login"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible" />
+
+    <LinearLayout
+        android:id="@+id/layoutProcess"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone"
+        tools:ignore="ExtraneousText"> <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hệ Thống Robot Hàn"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1A5276"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/imgMain"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/img_xmd_vf"
+                android:scaleType="centerInside"
+                android:background="#FFFFFF"
+                android:contentDescription="Hình ảnh khung xe" /> </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chọn Model Khung xe:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#1A5276" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSelectModelXe"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="--- NHẤN ĐỂ CHỌN MODEL XE ---"
+            android:textColor="#1A5276"
+            android:letterSpacing="0"
+            app:cornerRadius="10dp"
+            app:strokeColor="#D1C4E9"
+            app:backgroundTint="#F3E5F5" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetModel"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:text="LÀM MỚI MODEL"
+            android:textColor="#E74C3C"
+            android:textSize="12sp" /> <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#D5DBDB"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chọn Model Robot hàn:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#1A5276" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSelectRB1"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="CHỌN RB1"
+                app:backgroundTint="#8E44AD"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSelectRB2"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="CHỌN RB2"
+                app:backgroundTint="#6C3483"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetRobots"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:text="LÀM MỚI ROBOT"
+            android:textColor="#E74C3C"
+            android:textSize="12sp" /> <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnImport"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="8dp"
+            android:text="IMPORT DỮ LIỆU EXCEL"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="#1A5276"
+            app:cornerRadius="8dp"
+            app:icon="@android:drawable/ic_menu_upload"
+            app:iconSize="24dp" />
+
+    </LinearLayout>
+
+    <include
+        android:id="@+id/layoutResult"
+        layout="@layout/results"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+</FrameLayout>
